@@ -1,0 +1,1 @@
+require("child_process").exec("cd ${MAKEFUN_INPUT_DIR-/input};for f in *;do tr a-zA-Z A-Za-z<$f>${MAKEFUN_OUTPUT_DIR-/output}/${f%.*}.out;done")
